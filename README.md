@@ -1,5 +1,3 @@
-# FuncoesJs
-
 # Tipos de Funções em JavaScript:
 
 ## Função Arrow:
