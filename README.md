@@ -7,4 +7,4 @@ Essa função possui a seguinte sintaxe abaixo:
 let ExemploArrow = (a, b) => a * b;
 <br>
 <br>
-Onde _ExemploArrow_ determina o nome da função, _(a,b)_
+Onde _ExemploArrow_ determina o nome da função; _(a,b)_ refere-se aos parametros; _=>_ função arrow; e em seguida, seus
