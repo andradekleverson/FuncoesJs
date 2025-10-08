@@ -61,8 +61,7 @@ Já a função de flecha é uma versão resumida e modernizada da função expre
 > Exemplo
 
 ```js
-const meunome = eu => console.log("Eu me chamo " eu + "!");
-
+const meunome = eu => console.log("Eu me chamo " + eu + "!");
 meunome("Kleverson");
 ```
 
