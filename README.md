@@ -15,7 +15,7 @@ A vantagem disso é que vocẽ evita a repetição de linhas de código e manté
 Uma função declarada é a maneira mais comum e tradicional de criar uma função em JavaScript.
 <br>
 <br>
-Primeiro, utilizaremos a palavra reservada __function__ (que será o nosso ponto de partida). A seguir, dê um __nome__ à função, e entre parênteses __()__ declare os paramêtros dentro da função. Entre chaves __{}__, escreva o bloco de código dessa função.
+Primeiro, utilizaremos a palavra reservada function (que será o nosso ponto de partida). A seguir, dê um nome à função, e entre parênteses () declare os paramêtros dentro da função. Entre chaves {}, escreva o bloco de código dessa função.
 <br>
 <br>
 
@@ -30,13 +30,13 @@ function meunome(eu) {
 ```
 <br>
 <br>
-Ela é reconhecida pelo JavaScript antes mesmo de ter sido executada, então vocẽ pode fazer a _chamado da função_ antes de declará-la no código.
+Ela é reconhecida pelo JavaScript antes mesmo de ter sido executada, então vocẽ pode fazer a chamada da função antes de declará-la no código.
 <br>
 <br>
 
 # Função Expressa/Expression
 <br>
-Em relação à função expressa, é quando vocẽ guarda a _função_ dentro de uma _variável_. Nesse caso, a função será "expressa" como um valor.
+Em relação à função expressa, é quando vocẽ guarda a função dentro de uma variável. Nesse caso, a função será "expressa" como um valor.
 <br>
 <br>
 
@@ -54,14 +54,14 @@ meunome("Kleverson");
 
 # Funçao de Flecha/Arrow
 <br>
-Já a função de flecha é uma versão resumida e modernizada da função expressa. Nós apenas utilizamos a "flecha" _=>_ no lugar da palavra reservada _function_.
+Já a função de flecha é uma versão resumida e modernizada da função expressa. Nós apenas utilizamos a "flecha" => no lugar da palavra reservada function.
 <br>
 <br>
 
 > Exemplo
 
 ```js
-const meunome = eu => console.log("Eu me chamo " + eu + "!");
+const meunome = (eu) => console.log("Eu me chamo " + eu + "!");
 meunome("Kleverson");
 ```
 
