@@ -3,7 +3,7 @@
 Uma função em JavaScript é um bloco de código com um conjunto de instruções que realiza uma tarefa específíca.
 <br>
 <br>
-Toda vez que vocẽ quiser repetir uma mesma tarefa, pode utilizar a mesma função quando e quantas vezes forem necessárias.
+Toda vez que você quiser repetir uma mesma tarefa, pode utilizar a mesma função quando e quantas vezes forem necessárias.
 <br>
 <br>
 A vantagem disso é que vocẽ evita a repetição de linhas de código e mantém seu programa mais leve e organizado.
