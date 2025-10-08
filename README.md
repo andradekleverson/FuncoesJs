@@ -52,7 +52,7 @@ meunome("Kleverson");
 <br>
 <br>
 
-# Funçao de Flecha/Arrow
+# Função de Flecha/Arrow
 <br>
 Já a função de flecha é uma versão resumida e modernizada da função expressa. Nós apenas utilizamos a "flecha" => no lugar da palavra reservada function.
 <br>
